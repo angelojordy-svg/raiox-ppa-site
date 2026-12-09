@@ -1,6 +1,6 @@
 # Raio-X Técnico do PPA — 2026
 
-Versão publicada em 08/12/2026 a partir de dados públicos do PPA
+Versão publicada em 09/12/2026 a partir de dados públicos do PPA
 2026-2029 e das contas 2026 (`despesas_programas_2026_0101-0312.xlsx`).
 
 - `index.html` — índice, ranking e mapa das 35 UGs.
